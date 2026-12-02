@@ -119,29 +119,6 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
 figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   font-variant-numeric:tabular-nums}
 
-/* ── 数字 ── */
-#numbers{background:var(--paper)}
-.tracks{display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.track{background:var(--paper-2); border:1px solid var(--rule); border-radius:12px;
-  padding:1.1rem; min-width:0}
-.track-head{display:flex; align-items:baseline; justify-content:space-between; gap:.5rem;
-  flex-wrap:wrap}
-.tn{font-weight:700}
-.tk{font-size:.74rem; color:var(--ink-3)}
-.spark{width:100%; height:62px; max-width:100%; display:block; margin:.55rem 0 .3rem}
-.pts{display:flex; flex-wrap:wrap; gap:.3rem .9rem; font-variant-numeric:tabular-nums}
-.pt{display:flex; flex-direction:column; font-size:.72rem}
-.pm{color:var(--ink-3)}
-.pv{font-weight:700; font-size:.82rem}
-.spots{list-style:none; padding:0; margin:1.3rem 0 0; display:grid; gap:.7rem;
-  grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}
-.spots li{background:var(--paper-2); border:1px solid var(--rule); border-radius:12px;
-  padding:.85rem 1rem; display:flex; flex-direction:column; gap:.1rem; min-width:0}
-.sv{font-weight:700; font-size:1.3rem; font-variant-numeric:tabular-nums; line-height:1.2}
-.sv small{font-size:.62em; font-weight:500; color:var(--ink-3); margin-left:.1em}
-.sn{font-size:.84rem; font-weight:500}
-.sk{font-size:.72rem; color:var(--ink-3)}
-
 .end{padding-block:3rem 3.5rem}
 .end h2{font-family:var(--f-disp); font-weight:700; font-size:clamp(1.3rem,4.4vw,1.75rem);
   line-height:1.5}
@@ -177,7 +154,7 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
 </div>
 
 <nav class="nav" aria-label="コンテンツ">
-  <div class="wrap"><div class="nav-scroll"><a href="#hisho"><span>📔</span>オンライン秘書</a><a href="#insta"><span>🩷</span>Instagram</a><a href="#design"><span>🎨</span>デザイン</a><a href="#eigyo"><span>🗣️</span>営業代行</a><a href="#line"><span>💡</span>LINE構築</a><a href="#marke"><span>🍀</span>マーケティング</a><a href="#jisha"><span>📕</span>自社商品</a><a href="#ai"><span>🤖</span>AI活用</a><a href="#start"><span>🚩</span>入る前と、入ってから</a><a href="#community"><span>🤝</span>横のつながり</a><a href="#numbers"><span>📈</span>数字</a></div></div>
+  <div class="wrap"><div class="nav-scroll"><a href="#hisho"><span>📔</span>オンライン秘書</a><a href="#insta"><span>🩷</span>Instagram</a><a href="#design"><span>🎨</span>デザイン</a><a href="#eigyo"><span>🗣️</span>営業代行</a><a href="#line"><span>💡</span>LINE構築</a><a href="#marke"><span>🍀</span>マーケティング</a><a href="#jisha"><span>📕</span>自社商品</a><a href="#ai"><span>🤖</span>AI活用</a><a href="#start"><span>🚩</span>入る前と、入ってから</a><a href="#community"><span>🤝</span>横のつながり</a></div></div>
 </nav>
 
 <section class="sec" id="hisho">
@@ -745,41 +722,6 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   </div>
 </section>
 
-<section class="sec" id="numbers">
-  <div class="wrap">
-    <header class="sec-head">
-      <div class="sec-title"><span class="sec-emoji" aria-hidden="true">📈</span>
-        <h2>数字だけ並べると</h2><span class="sec-tag">本人の申告どおり</span></div>
-      <p class="sec-lead">毎月1日ごろ、全員が📙⌇進捗・成果報告に「月利」を書きます。続けて報告している人の推移です。</p>
-    </header>
-    <div class="tracks"><div class="track">
-  <div class="track-head"><span class="tn">ayaka</span><span class="tk">Instagram運用代行</span></div>
-  <svg class="spark" viewBox="0 0 260 60" role="img" aria-label="月利の推移"><path d="M 4.0,58.0 L 4.0,30.9 L 67.0,29.0 L 130.0,18.2 L 193.0,14.3 L 256.0,8.0 L 256.0,58.0 Z" fill="var(--accent-soft)"/><polyline points="4.0,30.9 67.0,29.0 130.0,18.2 193.0,14.3 256.0,8.0" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.0" cy="30.9" r="2" fill="var(--accent)"/><circle cx="67.0" cy="29.0" r="2" fill="var(--accent)"/><circle cx="130.0" cy="18.2" r="2" fill="var(--accent)"/><circle cx="193.0" cy="14.3" r="2" fill="var(--accent)"/><circle cx="256.0" cy="8.0" r="3.4" fill="var(--accent)"/></svg>
-  <div class="pts"><div class="pt"><span class="pm">2025/9</span><span class="pv">172,500</span></div><div class="pt"><span class="pm">2025/12</span><span class="pv">186,500</span></div><div class="pt"><span class="pm">2026/3</span><span class="pv">267,500</span></div><div class="pt"><span class="pm">2026/5</span><span class="pv">296,500</span></div><div class="pt"><span class="pm">2026/6</span><span class="pv">343,586</span></div></div>
-</div>
-<div class="track">
-  <div class="track-head"><span class="tn">yumi</span><span class="tk">オンライン秘書</span></div>
-  <svg class="spark" viewBox="0 0 260 60" role="img" aria-label="月利の推移"><path d="M 4.0,58.0 L 4.0,43.9 L 46.0,43.3 L 88.0,36.5 L 130.0,35.3 L 172.0,17.1 L 214.0,20.6 L 256.0,8.0 L 256.0,58.0 Z" fill="var(--accent-soft)"/><polyline points="4.0,43.9 46.0,43.3 88.0,36.5 130.0,35.3 172.0,17.1 214.0,20.6 256.0,8.0" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.0" cy="43.9" r="2" fill="var(--accent)"/><circle cx="46.0" cy="43.3" r="2" fill="var(--accent)"/><circle cx="88.0" cy="36.5" r="2" fill="var(--accent)"/><circle cx="130.0" cy="35.3" r="2" fill="var(--accent)"/><circle cx="172.0" cy="17.1" r="2" fill="var(--accent)"/><circle cx="214.0" cy="20.6" r="2" fill="var(--accent)"/><circle cx="256.0" cy="8.0" r="3.4" fill="var(--accent)"/></svg>
-  <div class="pts"><div class="pt"><span class="pm">2026/4</span><span class="pv">45,439</span></div><div class="pt"><span class="pm">2026/5</span><span class="pv">48,404</span></div><div class="pt"><span class="pm">2026/6</span><span class="pv">79,128</span></div><div class="pt"><span class="pm">2026/7</span><span class="pv">84,346</span></div><div class="pt"><span class="pm">2026/8</span><span class="pv">166,615</span></div><div class="pt"><span class="pm">2026/9</span><span class="pv">150,580</span></div><div class="pt"><span class="pm">2026/10</span><span class="pv">207,540</span></div></div>
-</div>
-<div class="track">
-  <div class="track-head"><span class="tn">なつみ（るる）</span><span class="tk">営業代行</span></div>
-  <svg class="spark" viewBox="0 0 260 60" role="img" aria-label="月利の推移"><path d="M 4.0,58.0 L 4.0,24.1 L 88.0,27.2 L 172.0,23.3 L 256.0,8.0 L 256.0,58.0 Z" fill="var(--accent-soft)"/><polyline points="4.0,24.1 88.0,27.2 172.0,23.3 256.0,8.0" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.0" cy="24.1" r="2" fill="var(--accent)"/><circle cx="88.0" cy="27.2" r="2" fill="var(--accent)"/><circle cx="172.0" cy="23.3" r="2" fill="var(--accent)"/><circle cx="256.0" cy="8.0" r="3.4" fill="var(--accent)"/></svg>
-  <div class="pts"><div class="pt"><span class="pm">2025/12</span><span class="pv">194,887</span></div><div class="pt"><span class="pm">2026/1</span><span class="pv">175,032</span></div><div class="pt"><span class="pm">2026/7</span><span class="pv">200,000</span></div><div class="pt"><span class="pm">2026/8</span><span class="pv">300,000</span></div></div>
-</div>
-<div class="track">
-  <div class="track-head"><span class="tn">あやか</span><span class="tk">Instagram運用代行</span></div>
-  <svg class="spark" viewBox="0 0 260 60" role="img" aria-label="月利の推移"><path d="M 4.0,58.0 L 4.0,47.6 L 67.0,54.0 L 130.0,8.0 L 193.0,8.0 L 256.0,8.0 L 256.0,58.0 Z" fill="var(--accent-soft)"/><polyline points="4.0,47.6 67.0,54.0 130.0,8.0 193.0,8.0 256.0,8.0" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.0" cy="47.6" r="2" fill="var(--accent)"/><circle cx="67.0" cy="54.0" r="2" fill="var(--accent)"/><circle cx="130.0" cy="8.0" r="2" fill="var(--accent)"/><circle cx="193.0" cy="8.0" r="2" fill="var(--accent)"/><circle cx="256.0" cy="8.0" r="3.4" fill="var(--accent)"/></svg>
-  <div class="pts"><div class="pt"><span class="pm">2026/5</span><span class="pv">12,000</span></div><div class="pt"><span class="pm">2026/6</span><span class="pv">0</span></div><div class="pt"><span class="pm">2026/7</span><span class="pv">86,900</span></div><div class="pt"><span class="pm">2026/8</span><span class="pv">86,900</span></div><div class="pt"><span class="pm">2026/9</span><span class="pv">86,900</span></div></div>
-</div>
-<div class="track">
-  <div class="track-head"><span class="tn">ゆき</span><span class="tk">オンライン秘書</span></div>
-  <svg class="spark" viewBox="0 0 260 60" role="img" aria-label="月利の推移"><path d="M 4.0,58.0 L 4.0,33.3 L 130.0,19.9 L 256.0,8.0 L 256.0,58.0 Z" fill="var(--accent-soft)"/><polyline points="4.0,33.3 130.0,19.9 256.0,8.0" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.0" cy="33.3" r="2" fill="var(--accent)"/><circle cx="130.0" cy="19.9" r="2" fill="var(--accent)"/><circle cx="256.0" cy="8.0" r="3.4" fill="var(--accent)"/></svg>
-  <div class="pts"><div class="pt"><span class="pm">2025/11</span><span class="pv">40,000</span></div><div class="pt"><span class="pm">2026/4</span><span class="pv">66,000</span></div><div class="pt"><span class="pm">2026/5</span><span class="pv">88,977</span></div></div>
-</div></div>
-    <ul class="spots"><li><span class="sv">280,000<small>円</small></span><span class="sn">あつし</span><span class="sk">LINE構築・2026年8月</span></li><li><span class="sv">70,000<small>円</small></span><span class="sn">ちひろ</span><span class="sk">LINE構築・2026年8月</span></li><li><span class="sv">58,500<small>円</small></span><span class="sn">さやか</span><span class="sk">LINE構築・2026年9月</span></li><li><span class="sv">50,000<small>円</small></span><span class="sn">さや</span><span class="sk">マーケティング・2026年8月</span></li><li><span class="sv">49,000<small>円</small></span><span class="sn">かなめ</span><span class="sk">自社商品・秘書・2026年7月</span></li><li><span class="sv">28,000<small>円</small></span><span class="sn">あい</span><span class="sk">オンライン秘書・2026年10月</span></li></ul>
-  </div>
-</section>
 
 <footer class="end">
   <div class="wrap">
