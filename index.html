@@ -112,17 +112,7 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
 .shot-img{position:relative}
 .shot-img a{display:block; text-decoration:none}
 .shot-img img{display:block; width:100%; height:auto; background:#fff}
-.shot.is-tall .shot-img{max-height:560px; overflow:hidden}
-.shot.is-tall .shot-img::after{content:""; position:absolute; inset:auto 0 0; height:150px;
-  background:linear-gradient(transparent, #fff 78%); pointer-events:none}
-.shot.is-tall.open .shot-img{max-height:none}
-.shot.is-tall.open .shot-img::after{display:none}
-.more{display:none}
-.shot.is-tall .more{display:block; width:100%; border:0; border-top:1px solid var(--bar-rule);
-  background:var(--bar); color:#5b5368; font-family:var(--f-body); font-size:.8rem;
-  font-weight:700; padding:.55rem; cursor:pointer}
-.shot.is-tall .more:hover{color:var(--accent-ink)}
-.more:focus-visible,.nav-scroll a:focus-visible{outline:2px solid var(--accent);
+.shot-img a:focus-visible,.nav-scroll a:focus-visible{outline:2px solid var(--accent);
   outline-offset:2px}
 figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   font-variant-numeric:tabular-nums}
@@ -161,7 +151,6 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
 @media (max-width:460px){
   .sec{padding-block:2.4rem}
   .feed{gap:1.7rem}
-  .shot.is-tall .shot-img{max-height:420px}
 }
 </style>
 
@@ -169,7 +158,7 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <div class="wrap">
     <p class="eyebrow">3Link / Discord</p>
     <h1>入ってみないと分からない、を<br><em>そのまま見せます。</em></h1>
-    <p class="hero-sub">3Link（すりんく）のメンバーだけが入れるDiscordを、実際に撮ったスクリーンショットです。加工も書き起こしもしていません。コンテンツごとに分けてあります。</p>
+    <p class="hero-sub">3Link（すりんく）のメンバーだけが入れるDiscordを、実際に撮ったスクリーンショットです。書き起こしはしていません。長い投稿は要点だけを切り出しています。コンテンツごとに分けてあります。</p>
     <ul class="stats">
       <li>スクショ <b>29</b> 枚</li>
       <li><b>19</b> 人のメンバー</li>
@@ -198,19 +187,18 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
       <p class="sec-count">スクリーンショット 3 枚</p>
     </header>
     <div class="feed">
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">契約が決まった日の報告。報酬条件も契約期間もそのまま共有している</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#情報交換部屋</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#情報交換部屋</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot00.webp" target="_blank" rel="noopener"
          aria-label="あいりさんの投稿を拡大して開く">
-        <img src="shots/shot00.webp" width="966" height="1378" loading="lazy" decoding="async"
+        <img src="shots/shot00.webp" width="827" height="613" loading="lazy" decoding="async"
              alt="あいりさんが2026年12月2日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>あいり・2026年12月2日</figcaption>
 </figure>
@@ -218,31 +206,29 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">応募文に「コツコツ」「丁寧」ばかり書いていたと気づいた回</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot01.webp" target="_blank" rel="noopener"
          aria-label="あずささんの投稿を拡大して開く">
-        <img src="shots/shot01.webp" width="966" height="506" loading="lazy" decoding="async"
+        <img src="shots/shot01.webp" width="827" height="500" loading="lazy" decoding="async"
              alt="あずささんが2026年4月24日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>あずさ・2026年4月24日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">3Linkの秘書業務から始めて、初月で月利28,000円</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot02.webp" target="_blank" rel="noopener"
          aria-label="aiさんの投稿を拡大して開く">
-        <img src="shots/shot02.webp" width="966" height="1193" loading="lazy" decoding="async"
+        <img src="shots/shot02.webp" width="827" height="613" loading="lazy" decoding="async"
              alt="aiさんが2026年11月8日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ai・2026年11月8日</figcaption>
 </figure>
@@ -259,51 +245,48 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
       <p class="sec-count">スクリーンショット 4 枚</p>
     </header>
     <div class="feed">
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">運用代行1か月目。リール16本でリーチ157万、フォロワー＋1.3万人</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot03.webp" target="_blank" rel="noopener"
          aria-label="あやかさんの投稿を拡大して開く">
-        <img src="shots/shot03.webp" width="966" height="1589" loading="lazy" decoding="async"
+        <img src="shots/shot03.webp" width="827" height="533" loading="lazy" decoding="async"
              alt="あやかさんが2026年8月4日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>あやか・2026年8月4日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">立ち上げから任されたアカウントが10か月で4.8万フォロワー。1投稿140万リーチ</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot04.webp" target="_blank" rel="noopener"
          aria-label="ayakaさんの投稿を拡大して開く">
-        <img src="shots/shot04.webp" width="966" height="1615" loading="lazy" decoding="async"
+        <img src="shots/shot04.webp" width="827" height="654" loading="lazy" decoding="async"
              alt="ayakaさんが2026年7月5日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ayaka・2026年7月5日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">PR案件の報酬交渉。1投稿15,000円→30,000円＋ストーリー8,000円。送ったDMの全文つき</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#👥⌇情報交換</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#👥⌇情報交換</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot05.webp" target="_blank" rel="noopener"
          aria-label="はるさんの投稿を拡大して開く">
-        <img src="shots/shot05.webp" width="966" height="1853" loading="lazy" decoding="async"
+        <img src="shots/shot05.webp" width="827" height="573" loading="lazy" decoding="async"
              alt="はるさんが2026年6月7日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>はる・2026年6月7日</figcaption>
 </figure>
@@ -311,15 +294,14 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">ストーリーズ勉強会のあと。苦手なデザインから逃げずに添削してみる、で終わっている</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot06.webp" target="_blank" rel="noopener"
          aria-label="えりさんの投稿を拡大して開く">
-        <img src="shots/shot06.webp" width="966" height="401" loading="lazy" decoding="async"
+        <img src="shots/shot06.webp" width="827" height="661" loading="lazy" decoding="async"
              alt="えりさんが2026年9月18日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>えり・2026年9月18日</figcaption>
 </figure>
@@ -340,15 +322,14 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">デザインは独学。プロに添削されたらどうなるんだろう、という不安から始まっている</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot07.webp" target="_blank" rel="noopener"
          aria-label="めぐさんの投稿を拡大して開く">
-        <img src="shots/shot07.webp" width="966" height="559" loading="lazy" decoding="async"
+        <img src="shots/shot07.webp" width="827" height="540" loading="lazy" decoding="async"
              alt="めぐさんが2026年4月29日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>めぐ・2026年4月29日</figcaption>
 </figure>
@@ -356,47 +337,44 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">AIが何でも作れる時代にデザインを学ぶ意味があるのか、内心不安だった</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot08.webp" target="_blank" rel="noopener"
          aria-label="りなさんの投稿を拡大して開く">
-        <img src="shots/shot08.webp" width="966" height="718" loading="lazy" decoding="async"
+        <img src="shots/shot08.webp" width="827" height="500" loading="lazy" decoding="async"
              alt="りなさんが2026年4月29日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>りな・2026年4月29日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">添削会で言われたことを全部書き出した回。「フォント＝声」</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot09.webp" target="_blank" rel="noopener"
          aria-label="あやのさんの投稿を拡大して開く">
-        <img src="shots/shot09.webp" width="966" height="955" loading="lazy" decoding="async"
+        <img src="shots/shot09.webp" width="827" height="493" loading="lazy" decoding="async"
              alt="あやのさんが2026年5月27日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>あやの・2026年5月27日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">同じ5章スライド課題の6回目の提出。この直後に「バッチリです」が返ってきた</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#課題提出部屋</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#課題提出部屋</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot10.webp" target="_blank" rel="noopener"
          aria-label="hiroyoさんの投稿を拡大して開く">
-        <img src="shots/shot10.webp" width="966" height="744" loading="lazy" decoding="async"
+        <img src="shots/shot10.webp" width="827" height="499" loading="lazy" decoding="async"
              alt="hiroyoさんが2026年10月4日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>hiroyo・2026年10月4日</figcaption>
 </figure>
@@ -413,51 +391,48 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
       <p class="sec-count">スクリーンショット 3 枚</p>
     </header>
     <div class="feed">
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">本業は看護師。話すのが苦手だから営業は向いていないと思っていた</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot11.webp" target="_blank" rel="noopener"
          aria-label="ゆきさんの投稿を拡大して開く">
-        <img src="shots/shot11.webp" width="966" height="770" loading="lazy" decoding="async"
+        <img src="shots/shot11.webp" width="827" height="581" loading="lazy" decoding="async"
              alt="ゆきさんが2026年10月15日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ゆき・2026年10月15日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">売れる人の質問の型「SPIN話法」。信頼＝（確かさ＋約束＋話しやすさ）÷売りたい気持ち</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot12.webp" target="_blank" rel="noopener"
          aria-label="えりさんの投稿を拡大して開く">
-        <img src="shots/shot12.webp" width="966" height="1034" loading="lazy" decoding="async"
+        <img src="shots/shot12.webp" width="827" height="573" loading="lazy" decoding="async"
              alt="えりさんが2026年11月20日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>えり・2026年11月20日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">営業代行で月30万円。前月は20万円だった</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot13.webp" target="_blank" rel="noopener"
          aria-label="るるさんの投稿を拡大して開く">
-        <img src="shots/shot13.webp" width="966" height="1548" loading="lazy" decoding="async"
+        <img src="shots/shot13.webp" width="827" height="453" loading="lazy" decoding="async"
              alt="るるさんが2026年9月1日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>るる・2026年9月1日</figcaption>
 </figure>
@@ -474,51 +449,48 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
       <p class="sec-count">スクリーンショット 3 枚</p>
     </header>
     <div class="feed">
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">LINE構築の案件を任され、初めて設計から配信まで実践。8月の月利7万円</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot14.webp" target="_blank" rel="noopener"
          aria-label="ちひろさんの投稿を拡大して開く">
-        <img src="shots/shot14.webp" width="966" height="1510" loading="lazy" decoding="async"
+        <img src="shots/shot14.webp" width="827" height="646" loading="lazy" decoding="async"
              alt="ちひろさんが2026年9月3日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ちひろ・2026年9月3日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">文章作成から配信まで案件を一本担当。9月の月利58,500円</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot15.webp" target="_blank" rel="noopener"
          aria-label="さや(さやか)さんの投稿を拡大して開く">
-        <img src="shots/shot15.webp" width="966" height="1721" loading="lazy" decoding="async"
+        <img src="shots/shot15.webp" width="827" height="573" loading="lazy" decoding="async"
              alt="さや(さやか)さんが2026年10月5日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>さや(さやか)・2026年10月5日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">提案の質は「リサーチで9割」決まる</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot16.webp" target="_blank" rel="noopener"
          aria-label="あずささんの投稿を拡大して開く">
-        <img src="shots/shot16.webp" width="966" height="1378" loading="lazy" decoding="async"
+        <img src="shots/shot16.webp" width="827" height="581" loading="lazy" decoding="async"
              alt="あずささんが2026年6月21日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>あずさ・2026年6月21日</figcaption>
 </figure>
@@ -535,35 +507,33 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
       <p class="sec-count">スクリーンショット 2 枚</p>
     </header>
     <div class="feed">
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">音声配信・LP制作・リサーチまで担当して月利50,000円</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot17.webp" target="_blank" rel="noopener"
          aria-label="さやさんの投稿を拡大して開く">
-        <img src="shots/shot17.webp" width="966" height="1747" loading="lazy" decoding="async"
+        <img src="shots/shot17.webp" width="827" height="654" loading="lazy" decoding="async"
              alt="さやさんが2026年9月8日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>さや・2026年9月8日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">依頼された作業が「何に向かっているのか」を考えられていなかった</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot18.webp" target="_blank" rel="noopener"
          aria-label="ゆきさんの投稿を拡大して開く">
-        <img src="shots/shot18.webp" width="966" height="1694" loading="lazy" decoding="async"
+        <img src="shots/shot18.webp" width="827" height="694" loading="lazy" decoding="async"
              alt="ゆきさんが2026年11月20日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ゆき・2026年11月20日</figcaption>
 </figure>
@@ -580,19 +550,18 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
       <p class="sec-count">スクリーンショット 2 枚</p>
     </header>
     <div class="feed">
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">栄養カウンセリングの初回面談が決まった</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#📙⌇進捗・成果報告</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot19.webp" target="_blank" rel="noopener"
          aria-label="ゆき(かなめ)さんの投稿を拡大して開く">
-        <img src="shots/shot19.webp" width="966" height="1800" loading="lazy" decoding="async"
+        <img src="shots/shot19.webp" width="827" height="654" loading="lazy" decoding="async"
              alt="ゆき(かなめ)さんが2026年10月5日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ゆき(かなめ)・2026年10月5日</figcaption>
 </figure>
@@ -600,15 +569,14 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">入って間もない頃に書いた、自社商品で月10万円という宣言</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#🔥⌇目標宣言</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#🔥⌇目標宣言</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot20.webp" target="_blank" rel="noopener"
          aria-label="まるさんの投稿を拡大して開く">
-        <img src="shots/shot20.webp" width="966" height="533" loading="lazy" decoding="async"
+        <img src="shots/shot20.webp" width="827" height="420" loading="lazy" decoding="async"
              alt="まるさんが2025年12月16日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>まる・2025年12月16日</figcaption>
 </figure>
@@ -625,35 +593,33 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
       <p class="sec-count">スクリーンショット 2 枚</p>
     </header>
     <div class="feed">
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">GoogleカレンダーとClaude Codeをつないで、実際に予定が入って感動した</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot21.webp" target="_blank" rel="noopener"
          aria-label="ゆきさんの投稿を拡大して開く">
-        <img src="shots/shot21.webp" width="966" height="1008" loading="lazy" decoding="async"
+        <img src="shots/shot21.webp" width="827" height="613" loading="lazy" decoding="async"
              alt="ゆきさんが2026年9月25日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ゆき・2026年9月25日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">AIに覚えさせるのは「優秀な新人に教える」のと同じ、が刺さった回</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot22.webp" target="_blank" rel="noopener"
          aria-label="なつさんの投稿を拡大して開く">
-        <img src="shots/shot22.webp" width="966" height="797" loading="lazy" decoding="async"
+        <img src="shots/shot22.webp" width="827" height="412" loading="lazy" decoding="async"
              alt="なつさんが2026年9月24日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>なつ・2026年9月24日</figcaption>
 </figure>
@@ -670,19 +636,18 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
       <p class="sec-count">スクリーンショット 3 枚</p>
     </header>
     <div class="feed">
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">別のスクールで学んだけれど、何がしたいのか分からないまま卒業していた</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot23.webp" target="_blank" rel="noopener"
          aria-label="hiroyoさんの投稿を拡大して開く">
-        <img src="shots/shot23.webp" width="966" height="744" loading="lazy" decoding="async"
+        <img src="shots/shot23.webp" width="827" height="581" loading="lazy" decoding="async"
              alt="hiroyoさんが2026年8月7日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>hiroyo・2026年8月7日</figcaption>
 </figure>
@@ -690,31 +655,29 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">子どもが産まれてからの違和感が、自分と向き合う中で消えていった</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot24.webp" target="_blank" rel="noopener"
          aria-label="ゆき(かなめ)さんの投稿を拡大して開く">
-        <img src="shots/shot24.webp" width="966" height="612" loading="lazy" decoding="async"
+        <img src="shots/shot24.webp" width="827" height="540" loading="lazy" decoding="async"
              alt="ゆき(かなめ)さんが2026年4月28日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ゆき(かなめ)・2026年4月28日</figcaption>
 </figure>
-<figure class="shot is-tall">
+<figure class="shot">
   <p class="hl">時間がないのではなくて、作ろうとしていなかった</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot25.webp" target="_blank" rel="noopener"
          aria-label="めぐさんの投稿を拡大して開く">
-        <img src="shots/shot25.webp" width="966" height="1034" loading="lazy" decoding="async"
+        <img src="shots/shot25.webp" width="827" height="460" loading="lazy" decoding="async"
              alt="めぐさんが2026年8月27日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>めぐ・2026年8月27日</figcaption>
 </figure>
@@ -735,15 +698,14 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">孤独で心が折れそうな時がある。横のつながりが【続ける】に繋がる</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot26.webp" target="_blank" rel="noopener"
          aria-label="ゆき(かなめ)さんの投稿を拡大して開く">
-        <img src="shots/shot26.webp" width="966" height="533" loading="lazy" decoding="async"
+        <img src="shots/shot26.webp" width="827" height="540" loading="lazy" decoding="async"
              alt="ゆき(かなめ)さんが2026年6月14日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ゆき(かなめ)・2026年6月14日</figcaption>
 </figure>
@@ -751,15 +713,14 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">人見知りだけど「はちさん・まゆこさんに会いたい」で大阪まで行った</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot27.webp" target="_blank" rel="noopener"
          aria-label="ゆきさんの投稿を拡大して開く">
-        <img src="shots/shot27.webp" width="966" height="691" loading="lazy" decoding="async"
+        <img src="shots/shot27.webp" width="827" height="573" loading="lazy" decoding="async"
              alt="ゆきさんが2026年6月14日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>ゆき・2026年6月14日</figcaption>
 </figure>
@@ -767,15 +728,14 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
   <p class="hl">2期生として入って、先輩受講生とも話せた交流会</p>
   <div class="shot-win">
     <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">タップで拡大</span></div>
+      <span class="shot-ch">#✍️⌇アウトプット</span><span class="shot-zoom">投稿から抜粋</span></div>
     <div class="shot-img">
       <a href="shots/shot28.webp" target="_blank" rel="noopener"
          aria-label="hiroyoさんの投稿を拡大して開く">
-        <img src="shots/shot28.webp" width="966" height="612" loading="lazy" decoding="async"
+        <img src="shots/shot28.webp" width="827" height="654" loading="lazy" decoding="async"
              alt="hiroyoさんが2026年8月31日に投稿した内容のスクリーンショット">
       </a>
     </div>
-    <button class="more" type="button">全文を表示</button>
   </div>
   <figcaption>hiroyo・2026年8月31日</figcaption>
 </figure>
@@ -825,21 +785,11 @@ figcaption{margin-top:.55rem; font-size:.76rem; color:var(--ink-3);
     <p>「できなかった」「手が止まった」「体調を崩した」という投稿も、同じ部屋に同じだけ残っています。続いている理由は、そういう月も書いて出せる場所があることでした。</p>
     <div class="note">
       <ul>
-        <li>画像はすべて3LinkのDiscordの実際の画面です。文章の修正・切り貼りはしていません。縦に長い投稿は、画面を分けて撮ったものを繋いでいます。</li>
+        <li>画像はすべて3LinkのDiscordの実際の画面です。長い投稿は要点だけを抜き出して表示しているため「⋯」で省略が入りますが、文章そのものの書き換え・並べ替えはしていません。黄色のマーカーはこちらで引いたものです。</li>
         <li>金額・再生数・フォロワー数・成約数はすべて本人の申告によるものです。個人の実績であり、同じ成果を保証するものではありません。</li>
-        <li>生徒本人の作業用リンク（Canvaなど）は画像の上から伏せています。</li>
+        <li>生徒本人の作業用リンク（CanvaやSNSのURLなど）は表示していません。</li>
         <li>講師・運営の投稿は含めていません。すべて受講生本人の投稿です。</li>
       </ul>
     </div>
   </div>
 </footer>
-<script>
-document.querySelectorAll('.shot.is-tall .more').forEach(function(b){
-  b.addEventListener('click', function(){
-    var f = b.closest('.shot');
-    var open = f.classList.toggle('open');
-    b.textContent = open ? '閉じる' : '全文を表示';
-    if(!open){ f.scrollIntoView({block:'nearest'}); }
-  });
-});
-</script>
